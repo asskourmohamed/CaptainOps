@@ -140,7 +140,7 @@ const logout = async (req, res) => {
 };
 
 // @desc    Vérification d'email
-// @route   GET /api/auth/verify-email/:token
+// @route   GET /api/auth/verify-email/:toke
 const verifyEmail = async (req, res) => {
   res.status(200).json({ message: 'Email vérifié (simulation)' });
 };
