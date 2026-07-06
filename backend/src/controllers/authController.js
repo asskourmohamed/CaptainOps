@@ -134,7 +134,7 @@ const refreshToken = async (req, res) => {
 };
 
 // @desc    Déconnexion
-// @route   POST /api/auth/logout
+// @route   POST /api/auth/logo
 const logout = async (req, res) => {
   res.status(200).json({ success: true, message: 'Déconnexion réussie' });
 };
